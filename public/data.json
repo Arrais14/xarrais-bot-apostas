@@ -1,31 +1,7 @@
 {
-  "fetchedAt": "2026-11-29T15:53:46.470Z",
+  "fetchedAt": "2026-11-30T19:46:05.050Z",
   "note": "Ligas atualizadas automaticamente: Brasileirão, Liga MX, Liga Portugal, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Liga Argentina.",
   "games": [
-    {
-      "id": "401841337",
-      "lg": "Brasileirão",
-      "d": "2026-11-27T23:00Z",
-      "v": "Estadio do Maracana",
-      "h": {
-        "n": "Fluminense",
-        "f": "WLWDW",
-        "r": "18-9-10",
-        "s": null
-      },
-      "a": {
-        "n": "Cruzeiro",
-        "f": "LDDLL",
-        "r": "21-6-10",
-        "s": null
-      },
-      "o": {
-        "h": 1.76,
-        "d": 3.37,
-        "a": 3.63,
-        "src": "betclic_fr"
-      }
-    },
     {
       "id": "401841336",
       "lg": "Brasileirão",
@@ -58,13 +34,13 @@
       "h": {
         "n": "Coritiba",
         "f": "WLDWL",
-        "r": "12-9-15",
+        "r": "12-10-15",
         "s": null
       },
       "a": {
         "n": "Flamengo",
         "f": "WWWDL",
-        "r": "24-8-4",
+        "r": "24-9-4",
         "s": null
       },
       "o": {
@@ -82,13 +58,13 @@
       "h": {
         "n": "Vitória",
         "f": "WDLLW",
-        "r": "12-8-16",
+        "r": "12-8-17",
         "s": null
       },
       "a": {
         "n": "Santos",
         "f": "DWLDL",
-        "r": "13-11-12",
+        "r": "14-11-12",
         "s": null
       },
       "o": {
@@ -106,13 +82,13 @@
       "h": {
         "n": "Corinthians",
         "f": "LDWWL",
-        "r": "10-11-15",
+        "r": "11-11-15",
         "s": null
       },
       "a": {
         "n": "Grêmio",
         "f": "DWLWL",
-        "r": "10-11-15",
+        "r": "10-11-16",
         "s": null
       },
       "o": {
@@ -130,13 +106,13 @@
       "h": {
         "n": "Internacional",
         "f": "LDLDL",
-        "r": "9-11-16",
+        "r": "10-11-16",
         "s": null
       },
       "a": {
         "n": "Red Bull Bragantino",
         "f": "DDLWW",
-        "r": "14-8-14",
+        "r": "14-8-15",
         "s": null
       },
       "o": {
@@ -154,13 +130,13 @@
       "h": {
         "n": "Mirassol",
         "f": "LDDDW",
-        "r": "10-11-15",
+        "r": "11-11-15",
         "s": null
       },
       "a": {
         "n": "Athletico-PR",
         "f": "LDLWW",
-        "r": "16-9-11",
+        "r": "16-9-12",
         "s": null
       },
       "o": {
@@ -178,13 +154,13 @@
       "h": {
         "n": "Atlético-MG",
         "f": "WLDLD",
-        "r": "14-10-12",
+        "r": "14-10-13",
         "s": null
       },
       "a": {
         "n": "Vasco da Gama",
         "f": "WLLDL",
-        "r": "13-8-15",
+        "r": "14-8-15",
         "s": null
       },
       "o": {
@@ -202,7 +178,7 @@
       "h": {
         "n": "Athletico-PR",
         "f": "LDLWW",
-        "r": "16-9-11",
+        "r": "16-9-12",
         "s": null
       },
       "a": {
@@ -211,7 +187,12 @@
         "r": "13-9-15",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 1.43,
+        "d": 3.7,
+        "a": 5.25,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401841339",
@@ -227,10 +208,15 @@
       "a": {
         "n": "Atlético-MG",
         "f": "WLDLD",
-        "r": "14-10-12",
+        "r": "14-10-13",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 1.84,
+        "d": 3.33,
+        "a": 3.15,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401841340",
@@ -246,10 +232,15 @@
       "a": {
         "n": "Internacional",
         "f": "LDLDL",
-        "r": "9-11-16",
+        "r": "10-11-16",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 2.25,
+        "d": 3.6,
+        "a": 2.38,
+        "src": "betano_uk"
+      }
     },
     {
       "id": "401841341",
@@ -259,7 +250,7 @@
       "h": {
         "n": "Flamengo",
         "f": "WWWDL",
-        "r": "24-8-4",
+        "r": "24-9-4",
         "s": null
       },
       "a": {
@@ -268,7 +259,12 @@
         "r": "5-9-23",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 1.04,
+        "d": 7.5,
+        "a": 14.5,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401841347",
@@ -278,16 +274,21 @@
       "h": {
         "n": "Grêmio",
         "f": "DWLWL",
-        "r": "10-11-15",
+        "r": "10-11-16",
         "s": null
       },
       "a": {
         "n": "Mirassol",
         "f": "LDDDW",
-        "r": "10-11-15",
+        "r": "11-11-15",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 1.69,
+        "d": 3.42,
+        "a": 3.63,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401841343",
@@ -303,10 +304,15 @@
       "a": {
         "n": "Coritiba",
         "f": "WLDWL",
-        "r": "12-9-15",
+        "r": "12-10-15",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 2.25,
+        "d": 3.27,
+        "a": 2.45,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401841344",
@@ -316,7 +322,7 @@
       "h": {
         "n": "Red Bull Bragantino",
         "f": "DDLWW",
-        "r": "14-8-14",
+        "r": "14-8-15",
         "s": null
       },
       "a": {
@@ -325,7 +331,12 @@
         "r": "18-9-10",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 1.65,
+        "d": 3.45,
+        "a": 3.8,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401841345",
@@ -341,10 +352,15 @@
       "a": {
         "n": "Corinthians",
         "f": "LDWWL",
-        "r": "10-11-15",
+        "r": "11-11-15",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 4.4,
+        "d": 3.43,
+        "a": 1.56,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401841346",
@@ -354,7 +370,7 @@
       "h": {
         "n": "Santos",
         "f": "DWLDL",
-        "r": "13-11-12",
+        "r": "14-11-12",
         "s": null
       },
       "a": {
@@ -363,7 +379,12 @@
         "r": "11-10-16",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 1.7,
+        "d": 3.5,
+        "a": 3.48,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401841342",
@@ -373,16 +394,21 @@
       "h": {
         "n": "Vasco da Gama",
         "f": "WLLDL",
-        "r": "13-8-15",
+        "r": "14-8-15",
         "s": null
       },
       "a": {
         "n": "Vitória",
         "f": "WDLLW",
-        "r": "12-8-16",
+        "r": "12-8-17",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 1.36,
+        "d": 4.05,
+        "a": 5.6,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401931997",
@@ -481,28 +507,47 @@
       }
     },
     {
-      "id": "401885389",
-      "lg": "Liga Portugal",
-      "d": "2026-11-27T20:15Z",
-      "v": "Estádio do Marítimo",
+      "id": "401931999",
+      "lg": "Liga MX",
+      "d": "2026-12-02T20:00Z",
+      "v": "Estadio BBVA",
       "h": {
-        "n": "Maritimo",
-        "f": "LLDWW",
-        "r": "2-2-7",
+        "n": "Monterrey",
+        "f": "LWWLW",
+        "r": "8-3-6",
         "s": null
       },
       "a": {
-        "n": "C.D. Nacional",
-        "f": "LLLWD",
-        "r": "4-1-7",
+        "n": "Guadalajara",
+        "f": "WWDWL",
+        "r": "9-6-2",
         "s": null
       },
       "o": {
-        "h": 2.05,
+        "h": 2.17,
         "d": 3.15,
-        "a": 3.48,
+        "a": 2.77,
         "src": "betclic_fr"
       }
+    },
+    {
+      "id": "401931984",
+      "lg": "Liga MX",
+      "d": "2026-12-02T20:00Z",
+      "v": "Estadio Nemesio Díez Riega",
+      "h": {
+        "n": "Toluca",
+        "f": "WDWLW",
+        "r": "7-6-4",
+        "s": null
+      },
+      "a": {
+        "n": "Cruz Azul",
+        "f": "LLLWW",
+        "r": "10-2-5",
+        "s": null
+      },
+      "o": null
     },
     {
       "id": "401885392",
@@ -603,13 +648,13 @@
       "h": {
         "n": "Gil Vicente",
         "f": "LLDWW",
-        "r": "5-3-3",
+        "r": "6-3-3",
         "s": null
       },
       "a": {
         "n": "Estoril",
         "f": "DLLLD",
-        "r": "0-2-8",
+        "r": "0-2-9",
         "s": null
       },
       "o": {
@@ -627,13 +672,13 @@
       "h": {
         "n": "FC Porto",
         "f": "WWWWW",
-        "r": "11-0-0",
+        "r": "12-0-0",
         "s": null
       },
       "a": {
         "n": "Sporting CP",
         "f": "WWWWD",
-        "r": "7-3-1",
+        "r": "7-3-2",
         "s": null
       },
       "o": null
@@ -656,9 +701,9 @@
         "s": null
       },
       "o": {
-        "h": 1.15,
-        "d": 6.75,
-        "a": 12.25,
+        "h": 1.13,
+        "d": 8,
+        "a": 12.75,
         "src": "betclic_fr"
       }
     },
@@ -680,33 +725,9 @@
         "s": null
       },
       "o": {
-        "h": 6.4,
-        "d": 4.1,
+        "h": 6.6,
+        "d": 4.2,
         "a": 1.43,
-        "src": "betclic_fr"
-      }
-    },
-    {
-      "id": "401879225",
-      "lg": "Premier League",
-      "d": "2026-11-27T20:00Z",
-      "v": "The City Ground",
-      "h": {
-        "n": "Nottingham Forest",
-        "f": "LWDDL",
-        "r": "3-3-6",
-        "s": null
-      },
-      "a": {
-        "n": "Chelsea",
-        "f": "LDLWW",
-        "r": "5-1-6",
-        "s": null
-      },
-      "o": {
-        "h": 2.3,
-        "d": 3.58,
-        "a": 2.75,
         "src": "betclic_fr"
       }
     },
@@ -814,13 +835,13 @@
       "h": {
         "n": "Brighton & Hove Albion",
         "f": "WWDLW",
-        "r": "7-1-3",
+        "r": "7-1-4",
         "s": null
       },
       "a": {
         "n": "Newcastle United",
         "f": "WLDWD",
-        "r": "3-4-4",
+        "r": "4-4-4",
         "s": null
       },
       "o": null
@@ -833,13 +854,13 @@
       "h": {
         "n": "Crystal Palace",
         "f": "DLWLL",
-        "r": "2-1-8",
+        "r": "2-1-9",
         "s": null
       },
       "a": {
         "n": "Hull City",
         "f": "LDDWW",
-        "r": "3-5-3",
+        "r": "4-5-3",
         "s": null
       },
       "o": {
@@ -857,13 +878,13 @@
       "h": {
         "n": "Fulham",
         "f": "DDLLL",
-        "r": "2-5-4",
+        "r": "2-5-5",
         "s": null
       },
       "a": {
         "n": "AFC Bournemouth",
         "f": "LDDDL",
-        "r": "5-3-3",
+        "r": "6-3-3",
         "s": null
       },
       "o": {
@@ -881,13 +902,13 @@
       "h": {
         "n": "Sunderland",
         "f": "LLDWL",
-        "r": "2-3-6",
+        "r": "2-3-7",
         "s": null
       },
       "a": {
         "n": "Tottenham Hotspur",
         "f": "LDDLL",
-        "r": "4-3-4",
+        "r": "5-3-4",
         "s": null
       },
       "o": {
@@ -905,13 +926,13 @@
       "h": {
         "n": "Arsenal",
         "f": "LWWWW",
-        "r": "9-1-1",
+        "r": "9-2-1",
         "s": null
       },
       "a": {
         "n": "Manchester City",
         "f": "WWWWW",
-        "r": "7-1-3",
+        "r": "7-2-3",
         "s": null
       },
       "o": {
@@ -939,9 +960,9 @@
         "s": null
       },
       "o": {
-        "h": 2.13,
-        "d": 3.47,
-        "a": 2.92,
+        "h": 2.27,
+        "d": 3.43,
+        "a": 2.8,
         "src": "betclic_fr"
       }
     },
@@ -959,13 +980,13 @@
       "a": {
         "n": "Crystal Palace",
         "f": "DLWLL",
-        "r": "2-1-8",
+        "r": "2-1-9",
         "s": null
       },
       "o": {
-        "h": 1.55,
-        "d": 4.2,
-        "a": 4.6,
+        "h": 1.52,
+        "d": 4.4,
+        "a": 4.95,
         "src": "betclic_fr"
       }
     },
@@ -977,7 +998,7 @@
       "h": {
         "n": "Hull City",
         "f": "LDDWW",
-        "r": "3-5-3",
+        "r": "4-5-3",
         "s": null
       },
       "a": {
@@ -987,9 +1008,9 @@
         "s": null
       },
       "o": {
-        "h": 3.85,
-        "d": 3.42,
-        "a": 1.83,
+        "h": 3.88,
+        "d": 3.47,
+        "a": 1.84,
         "src": "betclic_fr"
       }
     },
@@ -1007,13 +1028,13 @@
       "a": {
         "n": "Sunderland",
         "f": "LLDWL",
-        "r": "2-3-6",
+        "r": "2-3-7",
         "s": null
       },
       "o": {
-        "h": 1.33,
-        "d": 4.9,
-        "a": 7,
+        "h": 1.26,
+        "d": 5.5,
+        "a": 8.75,
         "src": "betclic_fr"
       }
     },
@@ -1025,7 +1046,7 @@
       "h": {
         "n": "Manchester City",
         "f": "WWWWW",
-        "r": "7-1-3",
+        "r": "7-2-3",
         "s": null
       },
       "a": {
@@ -1035,9 +1056,9 @@
         "s": null
       },
       "o": {
-        "h": 1.61,
-        "d": 4,
-        "a": 4.4,
+        "h": 1.58,
+        "d": 4.05,
+        "a": 4.7,
         "src": "betclic_fr"
       }
     },
@@ -1049,13 +1070,13 @@
       "h": {
         "n": "AFC Bournemouth",
         "f": "LDDDL",
-        "r": "5-3-3",
+        "r": "6-3-3",
         "s": null
       },
       "a": {
         "n": "Brighton & Hove Albion",
         "f": "WWDLW",
-        "r": "7-1-3",
+        "r": "7-1-4",
         "s": null
       },
       "o": null
@@ -1079,8 +1100,8 @@
       },
       "o": {
         "h": 1.88,
-        "d": 3.53,
-        "a": 3.53,
+        "d": 3.58,
+        "a": 3.48,
         "src": "betclic_fr"
       }
     },
@@ -1098,13 +1119,13 @@
       "a": {
         "n": "Arsenal",
         "f": "LWWWW",
-        "r": "9-1-1",
+        "r": "9-2-1",
         "s": null
       },
       "o": {
-        "h": 3.8,
+        "h": 3.6,
         "d": 3.5,
-        "a": 1.82,
+        "a": 1.86,
         "src": "betclic_fr"
       }
     },
@@ -1116,7 +1137,7 @@
       "h": {
         "n": "Newcastle United",
         "f": "WLDWD",
-        "r": "3-4-4",
+        "r": "4-4-4",
         "s": null
       },
       "a": {
@@ -1126,30 +1147,35 @@
         "s": null
       },
       "o": {
-        "h": 2.2,
+        "h": 2.17,
         "d": 3.7,
-        "a": 2.68,
+        "a": 2.7,
         "src": "betclic_fr"
       }
     },
     {
-      "id": "401882791",
-      "lg": "La Liga",
-      "d": "2026-11-27T20:00Z",
-      "v": "Estadi Ciutat de València",
+      "id": "401878749",
+      "lg": "Premier League",
+      "d": "2026-12-03T20:00Z",
+      "v": "Tottenham Hotspur Stadium",
       "h": {
-        "n": "Levante",
-        "f": "LDWDL",
-        "r": "2-6-6",
+        "n": "Tottenham Hotspur",
+        "f": "LDDLL",
+        "r": "5-3-4",
         "s": null
       },
       "a": {
-        "n": "Racing Santander",
-        "f": "WLWLD",
-        "r": "6-2-6",
+        "n": "Fulham",
+        "f": "DDLLL",
+        "r": "2-5-5",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 1.65,
+        "d": 3.7,
+        "a": 4.5,
+        "src": "betclic_fr"
+      }
     },
     {
       "id": "401882796",
@@ -1274,13 +1300,13 @@
       "h": {
         "n": "Deportivo",
         "f": "DWWDD",
-        "r": "3-6-4",
+        "r": "3-6-5",
         "s": null
       },
       "a": {
         "n": "Barcelona",
         "f": "WWWWW",
-        "r": "12-0-1",
+        "r": "13-0-1",
         "s": null
       },
       "o": {
@@ -1298,13 +1324,13 @@
       "h": {
         "n": "Celta Vigo",
         "f": "DDLLD",
-        "r": "2-7-4",
+        "r": "2-7-5",
         "s": null
       },
       "a": {
         "n": "Villarreal",
         "f": "LLLDD",
-        "r": "4-3-6",
+        "r": "5-3-6",
         "s": null
       },
       "o": {
@@ -1322,13 +1348,13 @@
       "h": {
         "n": "Real Sociedad",
         "f": "WDWLL",
-        "r": "7-1-5",
+        "r": "7-1-6",
         "s": null
       },
       "a": {
         "n": "Sevilla",
         "f": "WDLWW",
-        "r": "5-4-4",
+        "r": "6-4-4",
         "s": null
       },
       "o": {
@@ -1356,8 +1382,8 @@
         "s": null
       },
       "o": {
-        "h": 1.94,
-        "d": 3.15,
+        "h": 2,
+        "d": 2.92,
         "a": 3.88,
         "src": "betclic_fr"
       }
@@ -1370,7 +1396,7 @@
       "h": {
         "n": "Real Sociedad",
         "f": "WDWLL",
-        "r": "7-1-5",
+        "r": "7-1-6",
         "s": null
       },
       "a": {
@@ -1380,9 +1406,9 @@
         "s": null
       },
       "o": {
-        "h": 5.1,
-        "d": 4.8,
-        "a": 1.43,
+        "h": 5.5,
+        "d": 5,
+        "a": 1.41,
         "src": "betclic_fr"
       }
     },
@@ -1394,7 +1420,7 @@
       "h": {
         "n": "Barcelona",
         "f": "WWWWW",
-        "r": "12-0-1",
+        "r": "13-0-1",
         "s": null
       },
       "a": {
@@ -1404,33 +1430,9 @@
         "s": null
       },
       "o": {
-        "h": 1.34,
-        "d": 5.4,
+        "h": 1.35,
+        "d": 5.25,
         "a": 5.9,
-        "src": "betclic_fr"
-      }
-    },
-    {
-      "id": "401875004",
-      "lg": "Serie A",
-      "d": "2026-11-27T19:45Z",
-      "v": "Stadio Pier Luigi Penzo",
-      "h": {
-        "n": "Venezia",
-        "f": "LLLLL",
-        "r": "2-1-10",
-        "s": null
-      },
-      "a": {
-        "n": "Bologna",
-        "f": "DLDLL",
-        "r": "5-4-4",
-        "s": null
-      },
-      "o": {
-        "h": 2.98,
-        "d": 3.13,
-        "a": 2.35,
         "src": "betclic_fr"
       }
     },
@@ -1533,13 +1535,13 @@
       "h": {
         "n": "Sassuolo",
         "f": "LWDWL",
-        "r": "2-2-8",
+        "r": "2-3-8",
         "s": null
       },
       "a": {
         "n": "Napoli",
         "f": "DWLLW",
-        "r": "5-3-4",
+        "r": "5-4-4",
         "s": null
       },
       "o": {
@@ -1557,13 +1559,13 @@
       "h": {
         "n": "AS Roma",
         "f": "DWWWW",
-        "r": "9-3-0",
+        "r": "10-3-0",
         "s": null
       },
       "a": {
         "n": "Monza",
         "f": "WLDLL",
-        "r": "3-1-8",
+        "r": "3-1-9",
         "s": null
       },
       "o": {
@@ -1581,13 +1583,13 @@
       "h": {
         "n": "Como",
         "f": "LWWWD",
-        "r": "8-2-2",
+        "r": "9-2-2",
         "s": null
       },
       "a": {
         "n": "Juventus",
         "f": "WLDWW",
-        "r": "6-3-3",
+        "r": "6-3-4",
         "s": null
       },
       "o": {
@@ -1605,13 +1607,13 @@
       "h": {
         "n": "Lecce",
         "f": "LWLLW",
-        "r": "3-1-8",
+        "r": "3-1-9",
         "s": null
       },
       "a": {
         "n": "Atalanta",
         "f": "LLLWW",
-        "r": "4-3-5",
+        "r": "5-3-5",
         "s": null
       },
       "o": {
@@ -1639,33 +1641,9 @@
         "s": null
       },
       "o": {
-        "h": 4.75,
-        "d": 3.73,
+        "h": 4.6,
+        "d": 3.63,
         "a": 1.64,
-        "src": "betclic_fr"
-      }
-    },
-    {
-      "id": "401884720",
-      "lg": "Bundesliga",
-      "d": "2026-11-27T19:30Z",
-      "v": "Weserstadion",
-      "h": {
-        "n": "Werder Bremen",
-        "f": "DWDWL",
-        "r": "5-4-2",
-        "s": null
-      },
-      "a": {
-        "n": "Borussia Mönchengladbach",
-        "f": "LLLLL",
-        "r": "1-2-8",
-        "s": null
-      },
-      "o": {
-        "h": 1.61,
-        "d": 4.3,
-        "a": 4.4,
         "src": "betclic_fr"
       }
     },
@@ -1787,13 +1765,13 @@
       "h": {
         "n": "SC Freiburg",
         "f": "WDWWW",
-        "r": "7-1-2",
+        "r": "7-2-2",
         "s": null
       },
       "a": {
         "n": "RB Leipzig",
         "f": "WLWLW",
-        "r": "7-0-3",
+        "r": "7-1-3",
         "s": null
       },
       "o": {
@@ -1811,13 +1789,13 @@
       "h": {
         "n": "TSG Hoffenheim",
         "f": "LLWLL",
-        "r": "4-0-6",
+        "r": "4-0-7",
         "s": null
       },
       "a": {
         "n": "FC Augsburg",
         "f": "DLDWW",
-        "r": "3-3-4",
+        "r": "4-3-4",
         "s": null
       },
       "o": {
@@ -1835,43 +1813,19 @@
       "h": {
         "n": "Borussia Dortmund",
         "f": "DWWWW",
-        "r": "7-3-0",
+        "r": "7-3-1",
         "s": null
       },
       "a": {
         "n": "Bayer Leverkusen",
         "f": "WWDWL",
-        "r": "6-1-3",
+        "r": "7-1-3",
         "s": null
       },
       "o": {
         "h": 2.08,
         "d": 3.83,
         "a": 2.95,
-        "src": "betclic_fr"
-      }
-    },
-    {
-      "id": "401876392",
-      "lg": "Ligue 1",
-      "d": "2026-11-27T19:45Z",
-      "v": "Stade Francis-Le Blé",
-      "h": {
-        "n": "Brest",
-        "f": "LLWDD",
-        "r": "6-3-3",
-        "s": null
-      },
-      "a": {
-        "n": "Paris FC",
-        "f": "WDWWD",
-        "r": "7-2-3",
-        "s": null
-      },
-      "o": {
-        "h": 3.42,
-        "d": 3.37,
-        "a": 2.05,
         "src": "betclic_fr"
       }
     },
@@ -2003,13 +1957,13 @@
       "h": {
         "n": "AJ Auxerre",
         "f": "WWLLL",
-        "r": "3-2-6",
+        "r": "3-2-7",
         "s": null
       },
       "a": {
         "n": "Marseille",
         "f": "LLLLW",
-        "r": "6-0-5",
+        "r": "7-0-5",
         "s": null
       },
       "o": {
@@ -2027,13 +1981,13 @@
       "h": {
         "n": "Toulouse",
         "f": "WDLDL",
-        "r": "3-5-3",
+        "r": "4-5-3",
         "s": null
       },
       "a": {
         "n": "Stade Rennais",
         "f": "LWWWD",
-        "r": "5-2-4",
+        "r": "5-2-5",
         "s": null
       },
       "o": null
@@ -2046,13 +2000,13 @@
       "h": {
         "n": "Lyon",
         "f": "WDWDW",
-        "r": "6-2-3",
+        "r": "6-2-4",
         "s": null
       },
       "a": {
         "n": "AS Monaco",
         "f": "WDWWW",
-        "r": "4-5-2",
+        "r": "5-5-2",
         "s": null
       },
       "o": {
