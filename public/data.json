@@ -1,55 +1,7 @@
 {
-  "fetchedAt": "2026-12-23T14:27:01.670Z",
-  "note": "Ligas atualizadas automaticamente: Liga Portugal, Premier League, La Liga.",
+  "fetchedAt": "2026-12-24T14:28:31.629Z",
+  "note": "Ligas atualizadas automaticamente: Liga Portugal, Premier League.",
   "games": [
-    {
-      "id": "401885360",
-      "lg": "Liga Portugal",
-      "d": "2026-12-21T18:45Z",
-      "v": "Estádio do Rio Ave",
-      "h": {
-        "n": "Rio Ave",
-        "f": "LLWLL",
-        "r": "3-3-9",
-        "s": null
-      },
-      "a": {
-        "n": "Benfica",
-        "f": "WWWWD",
-        "r": "13-1-1",
-        "s": null
-      },
-      "o": {
-        "h": 21,
-        "d": 9.5,
-        "a": 1.08,
-        "src": "betclic_fr"
-      }
-    },
-    {
-      "id": "401885362",
-      "lg": "Liga Portugal",
-      "d": "2026-12-21T20:45Z",
-      "v": "Estádio Municipal 22 de Junho",
-      "h": {
-        "n": "FC Famalicao",
-        "f": "DDLLD",
-        "r": "4-5-6",
-        "s": null
-      },
-      "a": {
-        "n": "FC Porto",
-        "f": "WWWWW",
-        "r": "14-1-0",
-        "s": null
-      },
-      "o": {
-        "h": 8.5,
-        "d": 4.9,
-        "a": 1.32,
-        "src": "betclic_fr"
-      }
-    },
     {
       "id": "401885363",
       "lg": "Liga Portugal",
@@ -94,26 +46,26 @@
       "o": null
     },
     {
-      "id": "401879202",
-      "lg": "Premier League",
-      "d": "2026-12-21T20:00Z",
-      "v": "Stamford Bridge",
+      "id": "401885351",
+      "lg": "Liga Portugal",
+      "d": "2026-12-27T15:30Z",
+      "v": "Estádio de São Miguel",
       "h": {
-        "n": "Chelsea",
-        "f": "LDLWW",
-        "r": "7-2-7",
+        "n": "Santa Clara",
+        "f": "WDWWD",
+        "r": "7-5-3",
         "s": null
       },
       "a": {
-        "n": "Aston Villa",
-        "f": "WLDLL",
-        "r": "6-7-3",
+        "n": "Estrela",
+        "f": "WDWDD",
+        "r": "3-6-6",
         "s": null
       },
       "o": {
-        "h": 2.02,
-        "d": 3.8,
-        "a": 3.33,
+        "h": 1.87,
+        "d": 3.25,
+        "a": 3.6,
         "src": "betclic_fr"
       }
     },
@@ -135,9 +87,9 @@
         "s": null
       },
       "o": {
-        "h": 2.12,
-        "d": 3.32,
-        "a": 3.07,
+        "h": 2.1,
+        "d": 3.43,
+        "a": 3.2,
         "src": "betclic_fr"
       }
     },
@@ -159,9 +111,9 @@
         "s": null
       },
       "o": {
-        "h": 1.73,
-        "d": 3.42,
-        "a": 4.35,
+        "h": 1.76,
+        "d": 3.38,
+        "a": 4.2,
         "src": "betclic_fr"
       }
     },
@@ -204,7 +156,7 @@
       "o": {
         "h": 4.5,
         "d": 4.05,
-        "a": 1.59,
+        "a": 1.58,
         "src": "betclic_fr"
       }
     },
@@ -226,9 +178,9 @@
         "s": null
       },
       "o": {
-        "h": 2.12,
-        "d": 3.4,
-        "a": 2.98,
+        "h": 2.15,
+        "d": 3.42,
+        "a": 2.92,
         "src": "betclic_fr"
       }
     },
@@ -251,8 +203,8 @@
       },
       "o": {
         "h": 5.25,
-        "d": 4.3,
-        "a": 1.48,
+        "d": 4.35,
+        "a": 1.47,
         "src": "betclic_fr"
       }
     },
@@ -274,30 +226,83 @@
         "s": null
       },
       "o": {
-        "h": 3.75,
-        "d": 3.85,
-        "a": 1.75,
+        "h": 3.6,
+        "d": 3.8,
+        "a": 1.79,
         "src": "betclic_fr"
       }
     },
     {
-      "id": "401882765",
-      "lg": "La Liga",
-      "d": "2026-12-21T20:00Z",
-      "v": "San Mamés",
+      "id": "401878736",
+      "lg": "Premier League",
+      "d": "2026-12-27T14:00Z",
+      "v": "Coventry Building Society Arena",
       "h": {
-        "n": "Athletic Club",
-        "f": "DWWLL",
-        "r": "7-6-4",
+        "n": "Coventry City",
+        "f": "WLLLL",
+        "r": "5-1-10",
         "s": null
       },
       "a": {
-        "n": "Real Betis",
-        "f": "WWLWW",
-        "r": "9-4-4",
+        "n": "Chelsea",
+        "f": "LDLWW",
+        "r": "7-2-7",
         "s": null
       },
-      "o": null
+      "o": {
+        "h": 4.55,
+        "d": 4.15,
+        "a": 1.56,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401879195",
+      "lg": "Premier League",
+      "d": "2026-12-27T16:30Z",
+      "v": "Old Trafford",
+      "h": {
+        "n": "Manchester United",
+        "f": "DLDWL",
+        "r": "2-5-9",
+        "s": null
+      },
+      "a": {
+        "n": "Nottingham Forest",
+        "f": "LWDDL",
+        "r": "4-6-6",
+        "s": null
+      },
+      "o": {
+        "h": 1.94,
+        "d": 3.58,
+        "a": 3.28,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401878735",
+      "lg": "Premier League",
+      "d": "2026-12-27T19:00Z",
+      "v": "Selhurst Park",
+      "h": {
+        "n": "Crystal Palace",
+        "f": "DLWLL",
+        "r": "3-3-10",
+        "s": null
+      },
+      "a": {
+        "n": "Arsenal",
+        "f": "LWWWW",
+        "r": "11-4-1",
+        "s": null
+      },
+      "o": {
+        "h": 6.6,
+        "d": 4.75,
+        "a": 1.36,
+        "src": "betclic_fr"
+      }
     }
   ]
 }
