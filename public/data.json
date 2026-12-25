@@ -1,50 +1,7 @@
 {
-  "fetchedAt": "2026-12-24T14:28:31.629Z",
+  "fetchedAt": "2026-12-25T14:21:38.884Z",
   "note": "Ligas atualizadas automaticamente: Liga Portugal, Premier League.",
   "games": [
-    {
-      "id": "401885363",
-      "lg": "Liga Portugal",
-      "d": "2026-12-22T18:45Z",
-      "v": "Estádio Municipal de Braga",
-      "h": {
-        "n": "Braga",
-        "f": "WLWWD",
-        "r": "7-3-5",
-        "s": null
-      },
-      "a": {
-        "n": "Académico de Viseu",
-        "f": "WLDLD",
-        "r": "6-3-6",
-        "s": null
-      },
-      "o": {
-        "h": 1.42,
-        "d": 4.55,
-        "a": 6.4,
-        "src": "betclic_fr"
-      }
-    },
-    {
-      "id": "401885358",
-      "lg": "Liga Portugal",
-      "d": "2026-12-22T20:45Z",
-      "v": "Estádio José Alvalade",
-      "h": {
-        "n": "Sporting CP",
-        "f": "WWWWD",
-        "r": "10-3-2",
-        "s": null
-      },
-      "a": {
-        "n": "Estoril",
-        "f": "DLLLD",
-        "r": "1-3-10",
-        "s": null
-      },
-      "o": null
-    },
     {
       "id": "401885351",
       "lg": "Liga Portugal",
@@ -70,6 +27,78 @@
       }
     },
     {
+      "id": "401885354",
+      "lg": "Liga Portugal",
+      "d": "2026-12-28T18:00Z",
+      "v": "Estádio do Marítimo",
+      "h": {
+        "n": "Maritimo",
+        "f": "LLDWW",
+        "r": "2-3-9",
+        "s": null
+      },
+      "a": {
+        "n": "Braga",
+        "f": "WLWWD",
+        "r": "7-3-5",
+        "s": null
+      },
+      "o": {
+        "h": 4.9,
+        "d": 3.68,
+        "a": 1.55,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401885355",
+      "lg": "Liga Portugal",
+      "d": "2026-12-28T18:45Z",
+      "v": "Estádio Cidade de Barcelos",
+      "h": {
+        "n": "Gil Vicente",
+        "f": "LLDWW",
+        "r": "7-3-5",
+        "s": null
+      },
+      "a": {
+        "n": "Arouca",
+        "f": "DWLWW",
+        "r": "6-5-4",
+        "s": null
+      },
+      "o": {
+        "h": 1.92,
+        "d": 3.2,
+        "a": 3.47,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401885352",
+      "lg": "Liga Portugal",
+      "d": "2026-12-28T20:45Z",
+      "v": "Estádio do Dragão",
+      "h": {
+        "n": "FC Porto",
+        "f": "WWWWW",
+        "r": "14-1-0",
+        "s": null
+      },
+      "a": {
+        "n": "C.D. Nacional",
+        "f": "LLLWD",
+        "r": "5-2-8",
+        "s": null
+      },
+      "o": {
+        "h": 1.06,
+        "d": 8.25,
+        "a": 18.25,
+        "src": "betclic_fr"
+      }
+    },
+    {
       "id": "401878737",
       "lg": "Premier League",
       "d": "2026-12-26T12:30Z",
@@ -88,7 +117,7 @@
       },
       "o": {
         "h": 2.1,
-        "d": 3.43,
+        "d": 3.45,
         "a": 3.2,
         "src": "betclic_fr"
       }
@@ -111,9 +140,9 @@
         "s": null
       },
       "o": {
-        "h": 1.76,
-        "d": 3.38,
-        "a": 4.2,
+        "h": 1.78,
+        "d": 3.48,
+        "a": 4.35,
         "src": "betclic_fr"
       }
     },
@@ -154,9 +183,9 @@
         "s": null
       },
       "o": {
-        "h": 4.5,
-        "d": 4.05,
-        "a": 1.58,
+        "h": 4.65,
+        "d": 4.2,
+        "a": 1.59,
         "src": "betclic_fr"
       }
     },
@@ -178,9 +207,9 @@
         "s": null
       },
       "o": {
-        "h": 2.15,
-        "d": 3.42,
-        "a": 2.92,
+        "h": 2.17,
+        "d": 3.5,
+        "a": 2.98,
         "src": "betclic_fr"
       }
     },
@@ -202,9 +231,9 @@
         "s": null
       },
       "o": {
-        "h": 5.25,
-        "d": 4.35,
-        "a": 1.47,
+        "h": 5.5,
+        "d": 4.5,
+        "a": 1.48,
         "src": "betclic_fr"
       }
     },
@@ -226,9 +255,9 @@
         "s": null
       },
       "o": {
-        "h": 3.6,
-        "d": 3.8,
-        "a": 1.79,
+        "h": 3.7,
+        "d": 3.9,
+        "a": 1.81,
         "src": "betclic_fr"
       }
     },
@@ -250,9 +279,9 @@
         "s": null
       },
       "o": {
-        "h": 4.55,
-        "d": 4.15,
-        "a": 1.56,
+        "h": 4.65,
+        "d": 4.25,
+        "a": 1.59,
         "src": "betclic_fr"
       }
     },
@@ -274,9 +303,9 @@
         "s": null
       },
       "o": {
-        "h": 1.94,
-        "d": 3.58,
-        "a": 3.28,
+        "h": 1.95,
+        "d": 3.6,
+        "a": 3.22,
         "src": "betclic_fr"
       }
     },
@@ -298,9 +327,9 @@
         "s": null
       },
       "o": {
-        "h": 6.6,
-        "d": 4.75,
-        "a": 1.36,
+        "h": 6.5,
+        "d": 4.7,
+        "a": 1.37,
         "src": "betclic_fr"
       }
     }
