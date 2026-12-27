@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T13:49:57.427Z",
+  "fetchedAt": "2026-12-27T14:03:37.254Z",
   "note": "Ligas atualizadas automaticamente: Liga Portugal, Premier League.",
   "games": [
     {
@@ -20,9 +20,9 @@
         "s": null
       },
       "o": {
-        "h": 1.92,
-        "d": 3.3,
-        "a": 3.65,
+        "h": 1.86,
+        "d": 3.4,
+        "a": 4.05,
         "src": "betclic_fr"
       }
     },
@@ -44,9 +44,9 @@
         "s": null
       },
       "o": {
-        "h": 4.9,
-        "d": 3.68,
-        "a": 1.55,
+        "h": 4.95,
+        "d": 3.73,
+        "a": 1.59,
         "src": "betclic_fr"
       }
     },
@@ -68,9 +68,9 @@
         "s": null
       },
       "o": {
-        "h": 1.92,
-        "d": 3.2,
-        "a": 3.47,
+        "h": 1.97,
+        "d": 3.25,
+        "a": 3.5,
         "src": "betclic_fr"
       }
     },
@@ -92,9 +92,9 @@
         "s": null
       },
       "o": {
-        "h": 1.06,
-        "d": 8.25,
-        "a": 18.25,
+        "h": 1.08,
+        "d": 8.5,
+        "a": 17.5,
         "src": "betclic_fr"
       }
     },
@@ -116,9 +116,9 @@
         "s": null
       },
       "o": {
-        "h": 3.02,
+        "h": 2.93,
         "d": 3.2,
-        "a": 2.1,
+        "a": 2.15,
         "src": "betclic_fr"
       }
     },
@@ -142,6 +142,30 @@
       "o": null
     },
     {
+      "id": "401885356",
+      "lg": "Liga Portugal",
+      "d": "2026-12-30T20:15Z",
+      "v": "Estádio António Coimbra da Mota",
+      "h": {
+        "n": "Estoril",
+        "f": "DLLLD",
+        "r": "1-3-10",
+        "s": null
+      },
+      "a": {
+        "n": "Alverca",
+        "f": "LDLDL",
+        "r": "5-3-7",
+        "s": null
+      },
+      "o": {
+        "h": 2.53,
+        "d": 3.27,
+        "a": 2.38,
+        "src": "betclic_fr"
+      }
+    },
+    {
       "id": "401878737",
       "lg": "Premier League",
       "d": "2026-12-26T12:30Z",
@@ -149,13 +173,13 @@
       "h": {
         "n": "Aston Villa",
         "f": "WLDLL",
-        "r": "6-7-3",
+        "r": "7-7-3",
         "s": null
       },
       "a": {
         "n": "Leeds United",
         "f": "DWDDW",
-        "r": "7-6-3",
+        "r": "7-6-4",
         "s": null
       },
       "o": {
@@ -173,13 +197,13 @@
       "h": {
         "n": "Everton",
         "f": "WDDDW",
-        "r": "4-6-6",
+        "r": "4-6-7",
         "s": null
       },
       "a": {
         "n": "Sunderland",
         "f": "LLDWL",
-        "r": "3-5-8",
+        "r": "4-5-8",
         "s": null
       },
       "o": {
@@ -197,13 +221,13 @@
       "h": {
         "n": "Fulham",
         "f": "DDLLL",
-        "r": "2-7-7",
+        "r": "2-7-8",
         "s": null
       },
       "a": {
         "n": "Brighton & Hove Albion",
         "f": "WWDLW",
-        "r": "9-3-4",
+        "r": "10-3-4",
         "s": null
       },
       "o": null
@@ -216,13 +240,13 @@
       "h": {
         "n": "Ipswich Town",
         "f": "LWLLW",
-        "r": "3-3-10",
+        "r": "3-4-10",
         "s": null
       },
       "a": {
         "n": "Brentford",
         "f": "WDDDW",
-        "r": "6-7-3",
+        "r": "6-8-3",
         "s": null
       },
       "o": {
@@ -240,13 +264,13 @@
       "h": {
         "n": "Tottenham Hotspur",
         "f": "LDDLL",
-        "r": "5-5-6",
+        "r": "6-5-6",
         "s": null
       },
       "a": {
         "n": "AFC Bournemouth",
         "f": "LDDDL",
-        "r": "6-5-5",
+        "r": "6-5-6",
         "s": null
       },
       "o": {
@@ -264,13 +288,13 @@
       "h": {
         "n": "Hull City",
         "f": "LDDWW",
-        "r": "6-6-4",
+        "r": "6-7-4",
         "s": null
       },
       "a": {
         "n": "Liverpool",
         "f": "WDWDD",
-        "r": "8-5-3",
+        "r": "8-6-3",
         "s": null
       },
       "o": {
@@ -288,13 +312,13 @@
       "h": {
         "n": "Newcastle United",
         "f": "WLDWD",
-        "r": "7-4-5",
+        "r": "7-4-6",
         "s": null
       },
       "a": {
         "n": "Manchester City",
         "f": "WWWWW",
-        "r": "9-4-3",
+        "r": "10-4-3",
         "s": null
       },
       "o": {
@@ -322,9 +346,9 @@
         "s": null
       },
       "o": {
-        "h": 4.6,
-        "d": 4.2,
-        "a": 1.6,
+        "h": 4.9,
+        "d": 4,
+        "a": 1.55,
         "src": "betclic_fr"
       }
     },
@@ -346,9 +370,9 @@
         "s": null
       },
       "o": {
-        "h": 1.98,
-        "d": 3.7,
-        "a": 3.28,
+        "h": 2.05,
+        "d": 3.68,
+        "a": 3.33,
         "src": "betclic_fr"
       }
     },
@@ -370,9 +394,9 @@
         "s": null
       },
       "o": {
-        "h": 7,
+        "h": 8,
         "d": 5,
-        "a": 1.35,
+        "a": 1.36,
         "src": "betclic_fr"
       }
     },
@@ -384,19 +408,19 @@
       "h": {
         "n": "Hull City",
         "f": "LDDWW",
-        "r": "6-6-4",
+        "r": "6-7-4",
         "s": null
       },
       "a": {
         "n": "Leeds United",
         "f": "DWDDW",
-        "r": "7-6-3",
+        "r": "7-6-4",
         "s": null
       },
       "o": {
-        "h": 4.55,
+        "h": 4.4,
         "d": 3.45,
-        "a": 1.69,
+        "a": 1.72,
         "src": "betclic_fr"
       }
     },
@@ -408,13 +432,13 @@
       "h": {
         "n": "Tottenham Hotspur",
         "f": "LDDLL",
-        "r": "5-5-6",
+        "r": "6-5-6",
         "s": null
       },
       "a": {
         "n": "Brighton & Hove Albion",
         "f": "WWDLW",
-        "r": "9-3-4",
+        "r": "10-3-4",
         "s": null
       },
       "o": null
@@ -427,19 +451,187 @@
       "h": {
         "n": "Everton",
         "f": "WDDDW",
-        "r": "4-6-6",
+        "r": "4-6-7",
         "s": null
       },
       "a": {
         "n": "Manchester City",
         "f": "WWWWW",
-        "r": "9-4-3",
+        "r": "10-4-3",
         "s": null
       },
       "o": {
-        "h": 4.65,
-        "d": 4,
-        "a": 1.57,
+        "h": 4.6,
+        "d": 3.95,
+        "a": 1.59,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401878730",
+      "lg": "Premier League",
+      "d": "2026-12-30T19:30Z",
+      "v": "Coventry Building Society Arena",
+      "h": {
+        "n": "Coventry City",
+        "f": "WLLLL",
+        "r": "5-1-10",
+        "s": null
+      },
+      "a": {
+        "n": "Brentford",
+        "f": "WDDDW",
+        "r": "6-8-3",
+        "s": null
+      },
+      "o": {
+        "h": 3.68,
+        "d": 3.73,
+        "a": 1.79,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401879193",
+      "lg": "Premier League",
+      "d": "2026-12-30T19:30Z",
+      "v": "Selhurst Park",
+      "h": {
+        "n": "Crystal Palace",
+        "f": "DLWLL",
+        "r": "3-3-10",
+        "s": null
+      },
+      "a": {
+        "n": "AFC Bournemouth",
+        "f": "LDDDL",
+        "r": "6-5-6",
+        "s": null
+      },
+      "o": {
+        "h": 3.4,
+        "d": 3.6,
+        "a": 1.9,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401879191",
+      "lg": "Premier League",
+      "d": "2026-12-30T19:30Z",
+      "v": "Craven Cottage",
+      "h": {
+        "n": "Fulham",
+        "f": "DDLLL",
+        "r": "2-7-8",
+        "s": null
+      },
+      "a": {
+        "n": "Arsenal",
+        "f": "LWWWW",
+        "r": "11-4-1",
+        "s": null
+      },
+      "o": {
+        "h": 5.9,
+        "d": 4.3,
+        "a": 1.43,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401879188",
+      "lg": "Premier League",
+      "d": "2026-12-30T19:30Z",
+      "v": "Old Trafford",
+      "h": {
+        "n": "Manchester United",
+        "f": "DLDWL",
+        "r": "2-5-9",
+        "s": null
+      },
+      "a": {
+        "n": "Sunderland",
+        "f": "LLDWL",
+        "r": "4-5-8",
+        "s": null
+      },
+      "o": {
+        "h": 1.58,
+        "d": 3.95,
+        "a": 4.65,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401879187",
+      "lg": "Premier League",
+      "d": "2026-12-30T19:30Z",
+      "v": "St. James' Park",
+      "h": {
+        "n": "Newcastle United",
+        "f": "WLDWD",
+        "r": "7-4-6",
+        "s": null
+      },
+      "a": {
+        "n": "Nottingham Forest",
+        "f": "LWDDL",
+        "r": "4-6-6",
+        "s": null
+      },
+      "o": {
+        "h": 2.07,
+        "d": 3.4,
+        "a": 3.12,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401879194",
+      "lg": "Premier League",
+      "d": "2026-12-30T20:15Z",
+      "v": "Villa Park",
+      "h": {
+        "n": "Aston Villa",
+        "f": "WLDLL",
+        "r": "7-7-3",
+        "s": null
+      },
+      "a": {
+        "n": "Liverpool",
+        "f": "WDWDD",
+        "r": "8-6-3",
+        "s": null
+      },
+      "o": {
+        "h": 2.55,
+        "d": 3.7,
+        "a": 2.28,
+        "src": "betclic_fr"
+      }
+    },
+    {
+      "id": "401879189",
+      "lg": "Premier League",
+      "d": "2026-12-30T20:15Z",
+      "v": "Portman Road",
+      "h": {
+        "n": "Ipswich Town",
+        "f": "LWLLW",
+        "r": "3-4-10",
+        "s": null
+      },
+      "a": {
+        "n": "Chelsea",
+        "f": "LDLWW",
+        "r": "7-2-7",
+        "s": null
+      },
+      "o": {
+        "h": 4.5,
+        "d": 4.05,
+        "a": 1.59,
         "src": "betclic_fr"
       }
     }
